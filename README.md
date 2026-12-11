@@ -8,13 +8,17 @@
 
 | № | Задание | Файл | Что внутри |
 |---|---|---|---|
-| 1 | Vision & Scope | [docs/01-vision-and-scope.md](docs/01-vision-and-scope.md) | Видение, бизнес-цели, стейкхолдеры, акторы, In / Out of Scope, допущения; контекстная диаграмма |
-| 2 | UseCase Diagram | [docs/02-usecase-diagram.md](docs/02-usecase-diagram.md) | 3 диаграммы прецедентов (16 UC), перечень UC, пояснения к `include` / `extend` / обобщению |
-| 3 | Activity Diagram | [docs/03-activity-diagrams.md](docs/03-activity-diagrams.md) | 3 сложных процесса: бронирование (UC-02), заселение (UC-07), выселение (UC-09) |
-| 4 | Термины, правила, сущности | [docs/04-domain-analysis.md](docs/04-domain-analysis.md) | Глоссарий, 21 бизнес-правило (BR), сущности и их атрибуты |
-| 5 | UserStory, FR, AC, UC, NFR | [docs/05-user-stories.md](docs/05-user-stories.md) | 12 User Story; FR, критерии приёмки (Given / When / Then), 3 детальных Use Case, NFR, матрица трассируемости |
-| 6 | Диаграмма классов | [docs/06-class-diagram.md](docs/06-class-diagram.md) | Классы предметной области без технических деталей, перечисления статусов |
-| 7 | Диаграмма состояний | [docs/07-state-diagrams.md](docs/07-state-diagrams.md) | Жизненные циклы: Booking, Room, Contract, Invoice, Complaint |
+| 1 | Vision & Scope | [01-vision-and-scope.md](01-vision-and-scope.md) | Видение, бизнес-цели, стейкхолдеры, акторы, In / Out of Scope, допущения; контекстная диаграмма |
+| 2 | UseCase Diagram | [02-usecase-diagram.md](02-usecase-diagram.md) | 3 диаграммы прецедентов (16 UC), перечень UC, пояснения к `include` / `extend` / обобщению |
+| 3 | Activity Diagram | [03-activity-diagrams.md](03-activity-diagrams.md) | 3 сложных процесса: бронирование (UC-02), заселение (UC-07), выселение (UC-09) |
+| 4 | Термины, правила, сущности | [04-domain-analysis.md](04-domain-analysis.md) | Глоссарий, 21 бизнес-правило (BR), сущности и их атрибуты |
+| 5 | UserStory, FR, AC, UC, NFR | [05-user-stories.md](05-user-stories.md) | 12 User Story; FR, критерии приёмки (Given / When / Then), 3 детальных Use Case, NFR, матрица трассируемости |
+| 6 | Диаграмма классов | [06-class-diagram.md](06-class-diagram.md) | Классы предметной области без технических деталей, перечисления статусов |
+| 7 | Диаграмма состояний | [07-state-diagrams.md](07-state-diagrams.md) | Жизненные циклы: Booking, Room, Contract, Invoice, Complaint |
+| 8 | C4 — C1 Context | [08-c4-context.md](08-c4-context.md) | Контекст системы, пользователи, внешние системы и границы |
+| 9 | Ключевые NFR | [09-key-nfr.md](09-key-nfr.md) | Сводный перечень проверяемых требований к качеству |
+| 10 | ADR | [10-adr.md](10-adr.md) | Три архитектурных решения, альтернативы и последствия |
+| 11 | C4 — C2 Containers | [11-c4-containers.md](11-c4-containers.md) | Контейнеры, ответственность, технологии и взаимодействия |
 
 ## Как всё связано
 
@@ -27,6 +31,10 @@ flowchart LR
     D5["5. Требования<br/>US, FR, AC, NFR"]
     D6["6. Классы"]
     D7["7. Состояния"]
+    D8["8. C1 Контекст"]
+    D9["9. Ключевые NFR"]
+    D10["10. ADR"]
+    D11["11. C2 Контейнеры"]
 
     D1 -- "акторы и цели" --> D2
     D2 -- "сложные UC" --> D3
@@ -68,4 +76,4 @@ flowchart LR
 
 - Числа (время заезда и выезда, сроки отмены, проценты доплат, целевые показатели) — **рабочие**; они нужны, чтобы требования были проверяемыми, и должны быть согласованы с заказчиком.
 - Интервью и наблюдение за работой гостиницы не проводились — источники требований перечислены в [документе 1](docs/01-vision-and-scope.md#6-источники-требований).
-- Следующие этапы курса (HLD, ADR) в этот набор не входят.
+- Архитектурные модели C1/C2 и ADR добавлены в документы 8–11; решения являются проектными предложениями и требуют согласования перед реализацией.
